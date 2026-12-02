@@ -1,0 +1,13 @@
+
+Preguntas de justificación BLOQUE C:
+
+// PreparedStatement sirve para pasar datos a una consulta SQL de forma segura.
+// Las transacciones permiten guardar o deshacer los cambios.
+
+// Persistent es cuando un objeto esta conectado a la sesion.
+// Detached es cuando ya no esta conectado 
+
+// JOIN FETCH sirve para cargar los datos relacionados de una vez
+// y poder usarlos despues de cerrar la sesion.
+
+
